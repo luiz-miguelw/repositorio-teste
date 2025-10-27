@@ -1,12 +1,8 @@
-# Sistema de gestão de estágios
+# Repositorio teste 
 
 ## Descrição
-O sistema de gestão de estagios (SGE) é uma plataforma web destinada a centralizar e otimizar o processo de estágios de uma universidade, conectando alunos, empresas e a coordenação de curso.
+Este repositorio foi criado para a disciplina de engenharia de software 1, ele serve para meu aprendizado na criação de repositorios no git.
 
-## Funcionalidades
-- Possui banco de dados centralizado de vags de estágio, empresas cadastradas e alunos.
-- A automatizaçãoo do processo de candidatura, desde a aplicação do aluno até a contratação.
-- Relatórios estatisticos sobre os candidatos a uma determinada vaga.
 
 ## Estrutura do projeto
     src/ - Códigos fonte
